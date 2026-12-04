@@ -1,0 +1,7 @@
+*.pdf
+database/
+reports/
+public/covers/
+node_modules/
+dist/
+__pycache__/

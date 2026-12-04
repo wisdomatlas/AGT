@@ -1,0 +1,16 @@
+{
+  "name": "agt",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "py scripts/build_site.py && pagefind --site dist",
+    "preview": "py scripts/preview.py",
+    "check": "py scripts/check_release.py",
+    "predeploy": "py scripts/publication_check.py && npm run build && npm run check",
+    "deploy": "gh-pages -d dist --dotfiles"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0",
+    "gh-pages": "^6.3.0"
+  }
+}
